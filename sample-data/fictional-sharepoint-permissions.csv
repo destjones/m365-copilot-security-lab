@@ -1,0 +1,11 @@
+FileName,Department,DataClassification,SharingScope,ExternalSharing,AccessLevel
+Employee-Handbook.docx,HR,Internal,Organization,False,Read
+Compensation-Planning.xlsx,HR,Confidential,Organization,False,Edit
+Quarterly-Budget.xlsx,Accounting,Confidential,SpecificPeople,False,Read
+Product-Catalog.pdf,Operations,Public,Anyone,True,Read
+Employee-Records.xlsx,HR,Restricted,SpecificPeople,False,Edit
+Project-Timeline.xlsx,Operations,Internal,Organization,False,Edit
+Vendor-Contracts.pdf,Accounting,Confidential,ExternalGuests,True,Read
+Security-Configuration.xlsx,IT,Restricted,Organization,False,Read
+Training-Guide.docx,IT,Internal,SpecificPeople,False,Read
+Public-Announcement.docx,Operations,Public,Anyone,True,Read
