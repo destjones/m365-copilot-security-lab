@@ -149,7 +149,102 @@ Lab documentation:
 The `READY` and `REVIEW REQUIRED` classifications used in this lab are
 fictional educational classifications and do not represent official
 Microsoft Copilot readiness determinations.
+<br>
 
+### Lab 03: Data Access and Oversharing
+
+<br>
+
+The third hands-on security lab focuses on data access governance
+and potential oversharing risks within a fictional SharePoint environment.
+
+<br>
+
+Microsoft 365 Copilot operates within existing Microsoft 365 access
+permissions. As a result, overly broad access to organizational
+information can create additional data-exposure concerns during
+Copilot adoption.
+
+<br>
+
+This lab demonstrates how PowerShell can be used to evaluate
+fictional file-sharing configurations and identify conditions
+that may require additional security review.
+
+<br>
+
+The assessment evaluates:
+
+<br>
+
+- Information sensitivity and data classification
+- Sharing scope and intended audience
+- External-sharing configurations
+- Read and edit permissions
+- Potential excessive-access conditions
+- Inconsistent sharing configurations
+
+<br>
+
+The PowerShell script applies predefined assessment rules and
+assigns fictional risk classifications:
+
+<br>
+
+- **HIGH:** Potentially significant data-exposure concern
+- **MEDIUM:** Sharing configuration requiring additional review
+- **LOW:** No elevated risk identified by the lab's assessment rules
+- **REVIEW:** Inconsistent sharing information requiring verification
+
+<br>
+
+The assessment also generates security findings, review
+recommendations, department-level summaries, and an automated
+CSV security report.
+
+<br>
+
+Lab documentation:
+
+`labs/03-data-access-oversharing/README.md`
+
+<br>
+
+The assessment uses fictional data only and does not connect
+to SharePoint Online, Microsoft Graph, or a production environment.
+
+Risk classifications are educational examples and do not
+represent official Microsoft security ratings.
+
+<br>
+<br>
+
+### Security Readiness Lab Summary
+
+<br>
+
+The three completed technical labs explore complementary
+components of Microsoft 365 Copilot security.
+
+<br>
+
+| Lab | Security Area | Technical Assessment |
+|---|---|---|
+| Lab 01 | Identity Security | Fictional MFA analysis |
+| Lab 02 | Copilot Readiness | Multi-control readiness assessment |
+| Lab 03 | Data Security | Fictional permissions and oversharing analysis |
+
+<br>
+
+Together, these labs demonstrate how identity security,
+governance requirements, and data-access considerations can
+be incorporated into a fictional Copilot rollout strategy.
+
+<br>
+
+The technical exercises provide educational examples of
+security assessment and automation rather than validation
+of production Microsoft 365 security controls.
 <br>
 <br>
 
@@ -276,6 +371,57 @@ rather than being treated as one-time activities.
 The rollout strategy is supported by technical exercises and governance
 artifacts contained within this repository.
 
+<br>
+
+### Lab 01: Identity Security Foundation
+
+- `labs/01-identity-security/README.md`
+- `scripts/Get-MFAStatus.ps1`
+- `sample-data/fictional-users.csv`
+- `reports/mfa-audit-report.csv`
+
+<br>
+
+### Lab 02: Copilot Security Readiness
+
+- `labs/02-copilot-security-readiness/README.md`
+- `scripts/Test-CopilotSecurityReadiness.ps1`
+- `sample-data/fictional-copilot-users.csv`
+- `reports/copilot-readiness-report.csv`
+
+<br>
+
+### Lab 03: Data Access and Oversharing
+
+- `labs/03-data-access-oversharing/README.md`
+- `scripts/Test-DataOversharing.ps1`
+- `sample-data/fictional-sharepoint-permissions.csv`
+- `reports/oversharing-audit-report.csv`
+
+<br>
+
+### Governance Documentation
+
+- `governance/ai-acceptable-use-policy.md`
+- `governance/data-handling-standard.md`
+- `governance/security-checklist.md`
+
+<br>
+
+### Supporting Documentation
+
+- `docs/architecture.md`
+- `docs/adoption-strategy.md`
+
+<br>
+
+The technical labs demonstrate selected security concepts
+identified in the rollout strategy.
+
+They do not represent an actual Microsoft 365 Copilot
+deployment or production security assessment.
+
+<br>
 <br>
 
 ### Identity Security
