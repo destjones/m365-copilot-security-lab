@@ -359,9 +359,9 @@ The examples are intended for educational demonstration and should not contain r
 
 ## Adoption
 
-- [ ] Expand department-specific prompt examples
-- [ ] Add responsible prompting examples
-- [ ] Add AI security-awareness scenarios
+- [x] Expand department-specific prompt examples
+- [x] Add responsible prompting examples
+- [x] Add AI security-awareness scenarios
 
 ## Future Technical Exploration
 
