@@ -1,1 +1,139 @@
+# Microsoft 365 Copilot: Customer Care Prompt Examples
 
+## Overview
+
+This document demonstrates how Microsoft 365 Copilot can support
+customer service workflows through communication, issue summarization,
+and customer experience improvement.
+
+All scenarios use fictional information. No real customer records,
+support tickets, personal information, or employer data are included.
+
+---
+
+## Scenario 1: Customer Complaint Response
+
+### Objective
+
+Demonstrate how Copilot can help draft a professional response
+to a customer complaint.
+
+### Fictional Scenario
+
+A customer reports that an order arrived with a damaged item.
+
+The customer requests assistance with resolving the issue.
+
+### Example Prompt
+
+> Draft a professional and empathetic response to a fictional
+> customer who reported receiving a damaged product.
+>
+> Acknowledge the issue and explain that the request will be
+> reviewed by the appropriate support team.
+>
+> Do not promise a refund, replacement, or specific resolution
+> because those actions have not been approved.
+>
+> Keep the response concise, helpful, and professional.
+
+### Security Considerations
+
+- Do not include real customer names or order information.
+- Avoid unnecessary personal information.
+- Verify company procedures before promising a resolution.
+- Review AI-generated communications before sending.
+
+---
+
+## Scenario 2: Support Case Summary
+
+### Objective
+
+Demonstrate how Copilot can organize customer support information
+into a structured case summary.
+
+### Fictional Scenario
+
+A fictional customer reports:
+
+- An order was delivered two days later than expected.
+- One item was missing from the shipment.
+- The customer contacted support requesting an update.
+- The issue has not yet been resolved.
+
+### Example Prompt
+
+> Summarize the fictional customer support case below.
+>
+> Organize the information into:
+>
+> 1. Issue Summary
+> 2. Reported Problems
+> 3. Actions Already Taken
+> 4. Current Status
+> 5. Recommended Follow-Up
+>
+> Use only the information provided.
+>
+> Clearly identify any missing details.
+> Do not invent customer interactions, resolutions,
+> or actions that have not occurred.
+
+### Security Considerations
+
+- Use fictional or appropriately authorized support information.
+- Remove unnecessary personal identifiers.
+- Verify the summary against the original case information.
+- Do not treat AI-generated recommendations as completed actions.
+
+---
+
+## Scenario 3: Customer Communication Improvement
+
+### Objective
+
+Demonstrate how Copilot can improve the clarity and tone
+of customer-facing communication.
+
+### Fictional Scenario
+
+A customer needs an update about a delayed order.
+
+The original draft is:
+
+"Your order is delayed. We don't know when it will arrive.
+We'll update you when we know more."
+
+### Example Prompt
+
+> Rewrite the following fictional customer service message
+> to make it more professional, clear, and helpful:
+>
+> "Your order is delayed. We don't know when it will arrive.
+> We'll update you when we know more."
+>
+> Maintain the original meaning.
+>
+> Do not invent a delivery date, offer compensation,
+> or promise a resolution that has not been confirmed.
+>
+> Keep the message concise and appropriate for email.
+
+### Security Considerations
+
+- Confirm that the message accurately reflects the order status.
+- Avoid unsupported delivery promises.
+- Review communications before sending.
+- Ensure information is shared only with the intended recipient.
+
+---
+
+## Key Takeaway
+
+Microsoft 365 Copilot can help customer care teams draft responses,
+summarize support cases, and improve communication.
+
+However, users remain responsible for verifying information,
+protecting customer data, following approved procedures,
+and reviewing AI-generated responses before sending them.
