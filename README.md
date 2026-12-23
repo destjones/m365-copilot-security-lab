@@ -343,7 +343,7 @@ The examples are intended for educational demonstration and should not contain r
 
 - [x] AI Acceptable Use Policy
 - [x] AI Data Handling Standard
-- [ ] Copilot Security Readiness Checklist
+- [x] Copilot Security Readiness Checklist
 
 ## Technical Labs
 
@@ -355,7 +355,7 @@ The examples are intended for educational demonstration and should not contain r
 - [x] Create fictional Copilot readiness dataset
 - [x] Build Copilot readiness PowerShell assessment
 - [x] Generate Copilot readiness report
-- [ ] Lab 03: Data Access and Oversharing
+- [x] Lab 03: Data Access and Oversharing
 
 ## Adoption
 
